@@ -27,13 +27,20 @@ Library & verifier: [licenses.mostafameesr.cv](https://licenses.mostafameesr.cv/
 | Redistribution | Permitted with notices | Express grant only | Express grant only | Per order | Not included |
 | Term | Duration of rights (irrevocable) | Scheduled | Scheduled or perpetual | Per order | Fixed expiry |
 
-## Verify checksums
+## Verify checksums & signature
 
 All published license files and the registry are listed in [SHA256SUMS](SHA256SUMS) and [RELEASE.json](RELEASE.json).
 
 ```sh
 sha256sum -c SHA256SUMS
 ```
+
+This release is signed with Ed25519:
+
+- Public key: [public.pem](public.pem)
+- Signed manifest: [release-provenance.json](release-provenance.json)
+- Public key fingerprint (SHA-256 of raw 32-byte Ed25519 key):
+  `e85722b3e68e151e7e3199144c3b7e972816a5ccc88e1c4c4ad764b7836e7571`
 
 You can also verify any downloaded file locally in your browser at [licenses.mostafameesr.cv/verify/](https://licenses.mostafameesr.cv/verify/).
 

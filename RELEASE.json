@@ -3,7 +3,7 @@
   "name": "Mostafa Software Licenses",
   "version": "1.0.0",
   "status": "final",
-  "signed": false,
+  "signed": true,
   "files": [
     {
       "path": "LICENSES/registry.json",
@@ -60,5 +60,9 @@
       "size": 3220,
       "sha256": "600f0252bae1971a9eeb808d340f012aaf110c7c2ba7902f1572a798ffbe9e48"
     }
-  ]
+  ],
+  "signature_algorithm": "Ed25519",
+  "key_fingerprint": "e85722b3e68e151e7e3199144c3b7e972816a5ccc88e1c4c4ad764b7836e7571",
+  "public_key": "public.pem",
+  "provenance": "release-provenance.json"
 }
