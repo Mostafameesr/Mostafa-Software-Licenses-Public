@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "name": "Mostafa Software Licenses",
+  "version": "1.0.0",
+  "status": "final",
+  "signed": false,
+  "files": [
+    {
+      "path": "LICENSES/registry.json",
+      "size": 1021,
+      "sha256": "db3ec58190086e169584beeb00b237701cecff68f90e64f7cab37bd75ecc38c9"
+    },
+    {
+      "path": "LICENSES/MSL-O/LICENSE.md",
+      "size": 5600,
+      "sha256": "4835751d97c4625f2d386208227be7605a59969da96943d1da5f0a39d625ee3b"
+    },
+    {
+      "path": "LICENSES/MSL-O/LICENSE.txt",
+      "size": 5562,
+      "sha256": "bbcc6301a6f6ee16471ab16d2c33d83d34258f8502d98b9752bef382ee10bed2"
+    },
+    {
+      "path": "LICENSES/MSL-R/LICENSE.md",
+      "size": 4057,
+      "sha256": "44691a365bc562e2fe0115343232afc263f8ed9da0e63cca274c41ada2cdb7df"
+    },
+    {
+      "path": "LICENSES/MSL-R/LICENSE.txt",
+      "size": 4022,
+      "sha256": "bd2e5110629bb7c44aad96c45d4f145dbd2169cee124eb333a7bfe58b37f7621"
+    },
+    {
+      "path": "LICENSES/MSL-P/LICENSE.md",
+      "size": 3845,
+      "sha256": "1c3ab6dbea86aeaca9eeb919c6b3c52182f925ba2bf1f35effbae8d7a75f8a18"
+    },
+    {
+      "path": "LICENSES/MSL-P/LICENSE.txt",
+      "size": 3810,
+      "sha256": "4a07f513a0a8c9fbe0b3994040ca0d92d8182326fc378ccb1f3763924ed0c09b"
+    },
+    {
+      "path": "LICENSES/MSL-C/LICENSE.md",
+      "size": 3712,
+      "sha256": "dc19e402812a51911b0e95c0cef58c4a1c99584125891a8c6a805c6a6b058140"
+    },
+    {
+      "path": "LICENSES/MSL-C/LICENSE.txt",
+      "size": 3680,
+      "sha256": "9a431a1ea5c090797b98013e85baea89b93e2a78e66757699f093fa60896687a"
+    },
+    {
+      "path": "LICENSES/MSL-E/LICENSE.md",
+      "size": 3252,
+      "sha256": "3e8936a7646e3628893708f294c4c1c9d060ec28d08b1587e9f8b8fdf30883b6"
+    },
+    {
+      "path": "LICENSES/MSL-E/LICENSE.txt",
+      "size": 3220,
+      "sha256": "600f0252bae1971a9eeb808d340f012aaf110c7c2ba7902f1572a798ffbe9e48"
+    }
+  ]
+}

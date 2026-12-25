@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "status": "final",
+  "version": "1.0",
+  "profiles": [
+    {
+      "profile": "MSL-O",
+      "name": "Open",
+      "license_ref": "LicenseRef-MSL-O-1.0",
+      "document": "LICENSES/MSL-O/LICENSE.md",
+      "status": "final"
+    },
+    {
+      "profile": "MSL-R",
+      "name": "Restricted Source Access",
+      "license_ref": "LicenseRef-MSL-R-1.0",
+      "document": "LICENSES/MSL-R/LICENSE.md",
+      "status": "final"
+    },
+    {
+      "profile": "MSL-P",
+      "name": "Proprietary",
+      "license_ref": "LicenseRef-MSL-P-1.0",
+      "document": "LICENSES/MSL-P/LICENSE.md",
+      "status": "final"
+    },
+    {
+      "profile": "MSL-C",
+      "name": "Commercial Agreement",
+      "license_ref": "LicenseRef-MSL-C-1.0",
+      "document": "LICENSES/MSL-C/LICENSE.md",
+      "status": "final"
+    },
+    {
+      "profile": "MSL-E",
+      "name": "Evaluation",
+      "license_ref": "LicenseRef-MSL-E-1.0",
+      "document": "LICENSES/MSL-E/LICENSE.md",
+      "status": "final"
+    }
+  ]
+}
